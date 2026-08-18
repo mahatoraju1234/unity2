@@ -1,0 +1,60 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: "Segoe UI", Arial, sans-serif; color:#222; line-height:1.6; background:#f7f7f5; }
+a { text-decoration:none; color:inherit; }
+h1,h2,h3 { color:#0b2545; }
+
+.navbar { background:#0b2545; color:#fff; position:sticky; top:0; z-index:100; box-shadow:0 2px 8px rgba(0,0,0,.15); }
+.nav-container { max-width:1100px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; padding:10px 20px; flex-wrap:wrap; }
+.brand { display:flex; align-items:center; }
+.logo-img { height:50px; }
+.logo-placeholder { font-weight:bold; line-height:1.1; color:#d4af37; font-size:18px; }
+.logo-placeholder span { display:block; font-size:11px; color:#fff; letter-spacing:1px; }
+.nav-links { list-style:none; display:flex; gap:20px; flex-wrap:wrap; align-items:center; }
+.nav-links a { color:#fff; font-weight:500; padding:6px 4px; }
+.nav-links a:hover { color:#d4af37; }
+.admin-link { border:1px solid #d4af37; padding:6px 12px !important; border-radius:4px; }
+
+.hero { background:#0b2545; color:#fff; text-align:center; padding:90px 20px; }
+.hero h1 { color:#fff; font-size:42px; letter-spacing:2px; }
+.tagline { color:#d4af37; font-size:18px; letter-spacing:3px; margin-top:8px; }
+.subtitle { margin-top:20px; font-size:18px; }
+.btn { display:inline-block; margin-top:25px; background:#d4af37; color:#0b2545; padding:12px 28px; border-radius:4px; font-weight:bold; border:none; cursor:pointer; }
+.btn:hover { background:#c19c2f; }
+.btn-outline { background:transparent; border:1px solid #d4af37; color:#d4af37; margin-top:0; padding:8px 16px; }
+
+.services { max-width:1100px; margin:60px auto; padding:0 20px; text-align:center; }
+.services-sub { color:#666; margin-bottom:30px; }
+.service-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; margin-top:20px; }
+.service-card { background:#fff; border-left:4px solid #d4af37; padding:18px; border-radius:4px; box-shadow:0 1px 4px rgba(0,0,0,.08); text-align:left; }
+
+.gallery { max-width:1100px; margin:60px auto; padding:0 20px; text-align:center; }
+.gallery-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin-top:20px; }
+.gallery-item img { width:100%; height:160px; object-fit:cover; border-radius:6px; }
+.empty { color:#888; margin-top:10px; }
+
+.contact { max-width:700px; margin:60px auto; padding:0 20px; text-align:center; }
+.contact-box { background:#fff; padding:30px; border-radius:8px; box-shadow:0 1px 6px rgba(0,0,0,.08); }
+.contact-box p { margin:8px 0; }
+.note { color:#b8860b; font-weight:bold; margin-top:15px; }
+
+.footer { background:#0b2545; color:#ddd; margin-top:60px; }
+.footer-container { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; padding:40px 20px; }
+.footer-col h3, .footer-col h4 { color:#d4af37; margin-bottom:10px; }
+.footer-bottom { text-align:center; padding:15px; border-top:1px solid rgba(255,255,255,.1); font-size:13px; }
+
+.login-wrap { min-height:100vh; display:flex; align-items:center; justify-content:center; background:#0b2545; }
+.login-box { background:#fff; padding:40px; border-radius:8px; width:320px; }
+.login-box h2 { margin-bottom:20px; text-align:center; }
+.login-box label { display:block; margin-top:12px; font-size:14px; }
+.login-box input { width:100%; padding:10px; margin-top:6px; border:1px solid #ccc; border-radius:4px; }
+.login-box .btn { width:100%; margin-top:20px; }
+.error-msg { background:#fdecea; color:#c0392b; padding:8px; border-radius:4px; font-size:14px; margin-bottom:10px; }
+
+.admin-panel { max-width:1000px; margin:30px auto; padding:0 20px; }
+.admin-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; }
+.admin-section { background:#fff; padding:20px; border-radius:8px; margin-bottom:20px; box-shadow:0 1px 4px rgba(0,0,0,.08); }
+.upload-form { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-top:10px; }
+.current-logo { height:60px; margin-top:15px; display:block; }
+.admin-gallery-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:14px; margin-top:15px; }
+.admin-gallery-item img { width:100%; height:120px; object-fit:cover; border-radius:6px; }
+.btn-delete { margin-top:6px; background:#c0392b; color:#fff; border:none; padding:6px 10px; border-radius:4px; cursor:pointer; width:100%; }

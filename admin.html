@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel | Unity Legal Associates</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="loginSection" class="login-wrap">
+  <form id="loginForm" class="login-box">
+    <h2>Admin Login</h2>
+    <p id="loginError" class="error-msg" style="display:none;"></p>
+    <label>Email</label>
+    <input type="email" id="email" required>
+    <label>Password</label>
+    <input type="password" id="password" required>
+    <button type="submit" class="btn">Login</button>
+  </form>
+</div>
+
+<div id="dashboardSection" style="display:none;">
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand">
+        <div class="logo-placeholder" style="display:block;">UNITY<span>LEGAL ASSOCIATES</span></div>
+      </a>
+      <button id="logoutBtn" class="btn btn-outline">Logout</button>
+    </div>
+  </nav>
+
+  <div class="admin-panel">
+    <div class="admin-header"><h2>Admin Dashboard</h2></div>
+
+    <div class="admin-section">
+      <h3>Company Logo Upload</h3>
+      <form id="logoForm" class="upload-form">
+        <input type="file" id="logoInput" accept="image/*" required>
+        <button type="submit" class="btn">Upload Logo</button>
+      </form>
+      <img id="currentLogoPreview" class="current-logo" style="display:none;">
+    </div>
+
+    <div class="admin-section">
+      <h3>Gallery Photo Upload</h3>
+      <form id="photosForm" class="upload-form">
+        <input type="file" id="photosInput" accept="image/*" multiple required>
+        <button type="submit" class="btn">Upload Photos</button>
+      </form>
+    </div>
+
+    <div class="admin-section">
+      <h3>Gallery Photos (<span id="photoCount">0</span>)</h3>
+      <div id="adminGalleryGrid" class="admin-gallery-grid"></div>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="js/admin.js"></script>
+</body>
+</html>
